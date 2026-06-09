@@ -1,0 +1,6 @@
+{
+  "name": "English with Pink Panther",
+  "description": "Интерактивное приложение с Розовой Пантерой для изучения английского языка на уровнях A0-A1 с 10 увлекательными мини-играми.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
